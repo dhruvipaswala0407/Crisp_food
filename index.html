@@ -24,14 +24,14 @@
             </div>
             <div class="col-7 d-flex justify-around">
                 <div class="d-flex search-box align-center justify-between col-6">
-                    <button class="search-icon d-flex align-center justify-center"><i
+                    <button class="search-icon  cursor-pointer d-flex align-center justify-center"><i
                             class="ri-search-line"></i></button>
                     <input class="search-input" placeholder="Search for dishes, cuisines, or ingredients...">
                 </div>
                 <div class="col-3 d-flex justify-around">
-                    <button class="search-icon d-flex align-center justify-center"><i
+                    <button class="search-icon cursor-pointer  d-flex align-center justify-center"><i
                             class="ri-shopping-cart-line"></i></button>
-                    <button class="login-btn d-flex align-center justify-around">
+                    <button class="login-btn cursor-pointer d-flex align-center justify-around">
                         <div class="profile-img col-3">
                             <img src="./image/profile.png" alt="">
                         </div>
@@ -61,17 +61,17 @@
                 <p class="hero-subtitle">
                     Delicious, chef-crafted meals made fresh to order and delivered to your doorstep.
                 </p>
-                <div class="hero-tags d-flex justify-center">
+                <div class="hero-tags d-flex justify-center flex-wrap">
                     <a href="#trending" class="hero-tag">Trending</a>
                     <a href="#best-sellers" class="hero-tag">Best Sellers</a>
                     <a href="#new-arrivals" class="hero-tag">New Arrivals</a>
                     <a href="#offers" class="hero-tag">Offers</a>
                 </div>
-                <a href="#menu" class="hero-btn align-center">Order Now <span>&rarr;</span></a>
+                <a href="#menu" class="hero-btn cursor-pointer align-center">Order Now <span>&rarr;</span></a>
             </div>
         </section>
         <section>
-            <div class="cantainer">
+            <div class="cantainer d-flex">
                 <div class="col-3 filter-sidebar card-subtle">
                     <div class="d-flex justify-between align-center border-b-slate-100">
                         <div class="col-4 d-flex justify-center align-center p-10">
@@ -83,7 +83,7 @@
                         </div>
                     </div>
                     <div class="cat-box">
-                        <p class="cat-title">Categories</p>
+                        <p class="price-filter-title">Categories</p>
                         <ul class="cat-checkbox">
                             <li class="d-flex justify-between align-center">
                                 <div>
@@ -130,23 +130,409 @@
                         </ul>
                     </div>
                     <div class="price-filter">
-                        <div class="price-filter-header">
+                        <div class="price-filter-header d-flex align-center justify-between">
                             <h3 class="price-filter-title">Price Range</h3>
                             <span class="price-filter-badge">$5 – $35</span>
                         </div>
                         <input type="range" min="5" max="50" value="35" aria-label="Maximum price range"
-                            class="price-slider" />
-                        <div class="price-filter-scale">
+                            class="price-slider cursor-pointer" />
+                        <div class="price-filter-scale d-flex align-center justify-between">
                             <span>$5</span>
                             <span>$25</span>
                             <span>$50</span>
                         </div>
                     </div>
+                    <div class="rating-box">
+                        <p class="price-filter-title">Customer Rating</p>
+                        <ul class="cat-checkbox ">
+                            <li class="rat-radio ">
+                                <div class="d-flex">
+                                    <input type="radio">
+                                    <div class="star-box">
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-half-s-fill fill-star"></i>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="rat-radio">+
+                                <div class="d-flex">
+                                    <input type="radio">
+                                    <div class="star-box">
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-line star"></i>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="rat-radio">
+                                <div class="d-flex">
+                                    <input type="radio">
+                                    <div class="star-box">
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-line star"></i>
+                                        <i class="ri-star-s-line star"></i>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="dietry-option d-flex flex-wrap">
+                        <p class="price-filter-title">Customer Rating</p>
+                        <div class="dietary-options">
+                            <label class="dietary-label cursor-pointer">
+                                <input type="checkbox" checked class="dietary-checkbox" />
+                                <span class="dietary-pill emerald">
+                                    <i class="fa-solid fa-leaf"></i> Vegetarian
+                                </span>
+                            </label>
+
+                            <label class="dietary-label cursor-pointer">
+                                <input type="checkbox" class="dietary-checkbox" />
+                                <span class="dietary-pill emerald">
+                                    <i class="fa-solid fa-seedling"></i> Vegan
+                                </span>
+                            </label>
+
+                            <label class="dietary-label cursor-pointer">
+                                <input type="checkbox" class="dietary-checkbox" />
+                                <span class="dietary-pill amber">
+                                    <i class="fa-solid fa-wheat-awn-circle-exclamation"></i> Gluten-Free
+                                </span>
+                            </label>
+
+                            <label class="dietary-label cursor-pointer">
+                                <input type="checkbox" class="dietary-checkbox" />
+                                <span class="dietary-pill rose">
+                                    <i class="fa-solid fa-pepper-hot"></i> Spicy
+                                </span>
+                            </label>
+                        </div>
+                    </div>
                 </div>
-                <div class="col-9"></div>
+                <div class="col-9 filter-sidebar">
+                    <div class="sorting-bar d-flex align-center justify-between flex-wrap">
+                        <p class="sorting-count">
+                            Showing <strong>8</strong> delicious items
+                        </p>
+
+                        <div class="sorting-control d-flex align-center">
+                            <label for="sort-select" class="sorting-label">SORT BY:</label>
+                            <div class="select-wrapper">
+                                <select id="sort-select" class="sorting-select cursor-pointer">
+                                    <option value="popularity">Popularity</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="rating">Highest Rated</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down select-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-grid">
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                                    alt="Smoky Brioche Cheeseburger" class="product-image" />
+                                <span class="product-badge badge-amber">Bestseller</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Smoky Brioche Burger</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.9
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Flame-grilled patty, aged cheddar, caramelized onions, and house smoky aioli on
+                                    toasted brioche.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$14.50</span>
+                                    <button type="button" aria-label="Add Smoky Brioche Burger to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+                                    alt="Margherita Neapolitan Pizza" class="product-image" />
+                                <span class="product-badge badge-emerald">Vegetarian</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Margherita Wood-Fired</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.8
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    San Marzano tomatoes, fresh fior di latte mozzarella, sweet basil, and extra-virgin
+                                    olive oil.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$16.00</span>
+                                    <button type="button" aria-label="Add Margherita Wood-Fired to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80"
+                                    alt="Harvest Quinoa Bowl" class="product-image" />
+                                <span class="product-badge badge-teal">Vegan</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Harvest Buddha Bowl</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.7
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Roasted sweet potato, avocado, crispy chickpeas, baby kale, and lemon tahini
+                                    drizzle.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$13.25</span>
+                                    <button type="button" aria-label="Add Harvest Buddha Bowl to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80"
+                                    alt="Spicy Arrabbiata Penne" class="product-image" />
+                                <span class="product-badge badge-rose">Spicy</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Spicy Arrabbiata Penne</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.6
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Al dente penne tossed in fiery garlic-chili tomato sauce, topped with shaved
+                                    parmesan and parsley.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$15.00</span>
+                                    <button type="button" aria-label="Add Spicy Arrabbiata Penne to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+                                    alt="Mediterranean Crunch Salad" class="product-image" />
+                                <span class="product-badge badge-indigo">New</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Mediterranean Crunch Salad</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.8
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Crisp cucumber, heirloom tomatoes, Kalamata olives, feta crumble, and oregano
+                                    vinaigrette.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$11.90</span>
+                                    <button type="button" aria-label="Add Mediterranean Crunch Salad to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80"
+                                    alt="Classic Citrus Spritz" class="product-image" />
+                                <span class="product-badge badge-amber">Popular</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Saffron Citrus Spritz</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.9
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Refreshing blood orange, saffron syrup, sparkling water, and a sprig of fresh
+                                    rosemary.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$6.50</span>
+                                    <button type="button" aria-label="Add Saffron Citrus Spritz to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+                                    alt="Hot Honey Pepperoni Pizza" class="product-image" />
+                                <span class="product-badge badge-rose">Hot &amp; Sweet</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Hot Honey Pepperoni</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.9
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Crispy cup-and-char pepperoni, charred crust, mozzarella, and chili-infused
+                                    wildflower honey.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$18.50</span>
+                                    <button type="button" aria-label="Add Hot Honey Pepperoni to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card">
+                            <div class="product-media">
+                                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+                                    alt="Salted Caramel Glazed Donut" class="product-image" />
+                                <span class="product-badge badge-amber">Chef's Pick</span>
+                            </div>
+                            <div class="product-body d-flex">
+                                <div class="product-header d-flex justify-between">
+                                    <h3 class="product-title">Artisan Glazed Brioche</h3>
+                                    <span class="product-rating d-flex align-center">
+                                        <i class="fa-solid fa-star"></i> 4.8
+                                    </span>
+                                </div>
+                                <p class="product-description">
+                                    Pillow-soft brioche donuts finished with dark chocolate glaze, toasted nuts, and sea
+                                    salt flakes.
+                                </p>
+                                <div class="product-footer d-flex align-center justify-between">
+                                    <span class="product-price">$8.75</span>
+                                    <button type="button" aria-label="Add Artisan Glazed Brioche to cart"
+                                        class="add-button d-flex align-center justify-center cursor-pointer">
+                                        <i class="ri-add-line"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo d-flex align-center">
+                        <span class="footer-logo-icon d-flex align-center justify-center">
+                            <i class="ri-restaurant-2-fill"></i>
+                        </span>
+                        <span class="footer-logo-text">CrispSite</span>
+                    </a>
+                    <p class="footer-desc">
+                        Crafted with locally sourced ingredients, wood-fired warmth, and bold flavors delivered fresh to
+                        your table.
+                    </p>
+                    <div class="footer-socials d-flex align-center">
+                        <a href="#" aria-label="Facebook" class="social-link d-flex align-center justify-center">
+                            <i class="ri-facebook-circle-fill"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-link d-flex align-center justify-center">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link d-flex align-center justify-center">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Offers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Delivery Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li class="d-flex align-center">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>142 Midas Square, Parvat Gam , Surat</span>
+                        </li>
+                        <li class="d-flex align-center">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 9274472620</span>
+                        </li>
+                        <li class="d-flex align-center">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>dhruvipaswala4@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom d-flex align-center justify-between flex-wrap">
+                <p class="footer-copy">&copy; 2026 CrispSite. All rights reserved.</p>
+                <div class="footer-payments d-flex align-center">
+                    <i class="ri-visa-line"></i>
+                    <i class="ri-mastercard-line"></i>
+                    <i class="ri-alipay-fill"></i>
+                    <i class="ri-paypal-fill"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
