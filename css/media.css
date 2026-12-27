@@ -1,0 +1,56 @@
+
+/* Large Screens / Ultrawide (1440px+) */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1360px;
+  }
+}
+
+/* Small Laptop / Landscape Tablet (1024px - 1279px) */
+@media (max-width: 1279px) {
+  .container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+}
+
+/* Tablet Portrait (768px - 1023px) */
+@media (max-width: 1023px) {
+  .container {
+    padding: 0 18px;
+  }
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+  .container {
+    padding: 0 14px;
+  }
+  .header-top {
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .search-box {
+    order: 3;
+    max-width: 100%;
+  }
+
+  .nav-links {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  body {
+    padding-top: 155px;
+  }
+}
+
+/* Small Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 12px;
+  }
+}
