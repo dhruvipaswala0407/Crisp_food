@@ -1,32 +1,38 @@
-
 /* Large Screens / Ultrawide (1440px+) */
 @media (min-width: 1440px) {
-  .container {
-    max-width: 1360px;
-  }
+    .container {
+        max-width: 1360px;
+    }
 }
 
 /* Small Laptop / Landscape Tablet (1024px - 1279px) */
 @media (max-width: 1279px) {
-  .container {
-    max-width: 100%;
-    padding: 0 20px;
-  }
-   /* .product-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  } */
+    .container {
+        max-width: 100%;
+        padding: 0 20px;
+    }
 }
 
 /* Tablet Portrait (768px - 1023px) */
 @media (max-width: 1023px) {
-  .container {
-    padding: 0 18px;
-  }
-    .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    .container {
+        padding: 0 18px;
+    }
 
-  }
-   .footer-grid {
+    .menu-layout {
+        flex-direction: column;
+    }
+
+    .filter-sidebar,
+    .content-area {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 2rem;
     }
@@ -34,54 +40,74 @@
 
 /* Mobile (up to 767px) */
 @media (max-width: 767px) {
-  .container {
-    padding: 0 14px;
-  }
-  .header-top {
-    flex-wrap: wrap;
-    padding: 10px 14px;
-    gap: 10px;
-  }
+    body {
+        padding-top: 162px;
+    }
 
-  .search-box {
-    order: 3;
-    max-width: 100%;
-  }
+    .container {
+        padding: 0 14px;
+    }
 
-  .nav-links {
-    gap: 16px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+    .header-top {
+        padding: 10px 14px;
+        gap: 10px;
+    }
 
-  body {
-    padding-top: 155px;
-  }
- .sorting-bar {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0.875rem 1rem;
-  }
+    .logo {
+        width: 120px;
+        height: 38px;
+    }
 
-  .sorting-control {
-    width: 100%;
-    justify-content: space-between;
-  }
+    .search-box {
+        order: 3;
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+    }
 
-  .select-wrapper {
-    flex: 1;
-  }
+    .nav-links {
+        gap: 14px;
+    }
 
-  .sorting-select {
-    width: 100%;
-    min-width: 0;
-  }
+    .hero-section {
+        min-height: 320px;
+        padding: 32px 16px;
+    }
 
-  .product-grid {
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-    gap: 1.25rem;
-  }
-     .site-footer {
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .sorting-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.875rem 1rem;
+    }
+
+    .sorting-control {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .select-wrapper {
+        flex: 1;
+    }
+
+    .sorting-select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+
+    .site-footer {
         padding: 2.5rem 0 1.25rem;
     }
 
@@ -102,18 +128,28 @@
     }
 }
 
-
 /* Small Mobile (up to 480px) */
 @media (max-width: 480px) {
-  .container {
-    padding: 0 12px;
-  }
-   .site-footer {
-        padding: 2rem 0 1rem;
+    .container {
+        padding: 0 12px;
     }
 
-    .site-footer .container {
-        padding: 0 12px;
+    .login-btn {
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+
+    .hero-title {
+        font-size: 26px;
+    }
+
+    .hero-tag {
+        padding: 5px 12px;
+        font-size: 12px;
+    }
+
+    .site-footer {
+        padding: 2rem 0 1rem;
     }
 
     .footer-grid {
@@ -135,7 +171,7 @@
     }
 
     .footer-contact i {
-        margin-top: 0.2rem;
+        margin-top: 0.15rem;
     }
 
     .footer-copy {
@@ -148,6 +184,25 @@
     }
 }
 
+/* Extra Small Mobile (300px - 360px) */
+@media (max-width: 360px) {
+    body {
+        padding-top: 170px;
+    }
 
+    .login-text {
+        display: none;
+    }
 
+    .nav-links {
+        gap: 10px;
+    }
 
+    .nav-links > li > a {
+        font-size: 13px;
+    }
+
+    .dropdown-menu {
+        min-width: 160px;
+    }
+}

@@ -7,7 +7,7 @@
     <title>Crisp Food</title>
     <!-- FAVICON -->
     <link rel="icon" href="./image/cutlery.png">
-    <!-- remix -->
+    <!-- Remix Icon -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
     <!-- CSS -->
     <link rel="stylesheet" href="./css/style.css">
@@ -16,37 +16,49 @@
 
 <body>
     <header class="site-header">
-        <div class="container d-flex justify-between align-center">
-            <div class="col-3">
-                <a href="./index.html" class="col-3 logo align-center">
-                    <img src="./image/logo.png" alt="LOGO">
-                </a>
+        <div class="container header-top d-flex justify-between align-center flex-wrap">
+            <a href="./index.html" class="logo d-flex align-center">
+                <img src="./image/logo.png" alt="LOGO">
+            </a>
+
+            <div class="d-flex search-box align-center justify-between">
+                <button type="button" class="search-icon cursor-pointer d-flex align-center justify-center" aria-label="Search">
+                    <i class="ri-search-line"></i>
+                </button>
+                <input type="text" class="search-input" placeholder="Search for dishes, cuisines, or ingredients...">
             </div>
-            <div class="col-7 d-flex justify-around">
-                <div class="d-flex search-box align-center justify-between col-6">
-                    <button class="search-icon  cursor-pointer d-flex align-center justify-center"><i
-                            class="ri-search-line"></i></button>
-                    <input class="search-input" placeholder="Search for dishes, cuisines, or ingredients...">
-                </div>
-                <div class="col-3 d-flex justify-around">
-                    <button class="search-icon cursor-pointer  d-flex align-center justify-center"><i
-                            class="ri-shopping-cart-line"></i></button>
-                    <button class="login-btn cursor-pointer d-flex align-center justify-around">
-                        <div class="profile-img col-3">
-                            <img src="./image/profile.png" alt="">
-                        </div>
-                        <div class="col-9">
-                            <p>Sign In/Account</p>
-                        </div>
-                    </button>
-                </div>
+
+            <div class="header-actions d-flex align-center">
+                <button type="button" class="search-icon cart-btn cursor-pointer d-flex align-center justify-center" aria-label="Cart">
+                    <i class="ri-shopping-cart-line"></i>
+                </button>
+                <button type="button" class="login-btn cursor-pointer d-flex align-center justify-center">
+                    <i class="ri-user-line"></i>
+                    <span class="login-text">Sign In</span>
+                </button>
             </div>
         </div>
+
         <nav class="navbar">
             <div class="container d-flex justify-center align-center">
-                <ul class="nav-links d-flex align-center">
+                <ul class="nav-links d-flex align-center flex-wrap justify-center">
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#menu" class="active">Menu</a></li>
+
+                    <!-- DROPDOWN BUTTON -->
+                    <li class="dropdown">
+                        <a href="#menu" class="active dropdown-toggle d-flex align-center">
+                            Menu <i class="ri-arrow-down-s-line dropdown-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#burgers" class="d-flex align-center"><i class="ri-restaurant-line"></i> Burgers</a></li>
+                            <li><a href="#pizza" class="d-flex align-center"><i class="ri-pie-chart-line"></i> Pizza</a></li>
+                            <li><a href="#bowls" class="d-flex align-center"><i class="ri-bowl-line"></i> Bowls</a></li>
+                            <li><a href="#pasta" class="d-flex align-center"><i class="ri-restaurant-2-line"></i> Pasta</a></li>
+                            <li><a href="#salads" class="d-flex align-center"><i class="ri-leaf-line"></i> Salads</a></li>
+                            <li><a href="#desserts" class="d-flex align-center"><i class="ri-cake-3-line"></i> Desserts</a></li>
+                        </ul>
+                    </li>
+
                     <li><a href="#offers">Offers</a></li>
                     <li><a href="#about">About Us</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -54,6 +66,7 @@
             </div>
         </nav>
     </header>
+
     <main>
         <section class="hero-section d-flex align-center justify-center text-center">
             <div class="container hero-content d-flex align-center text-center">
@@ -67,68 +80,72 @@
                     <a href="#new-arrivals" class="hero-tag">New Arrivals</a>
                     <a href="#offers" class="hero-tag">Offers</a>
                 </div>
-                <a href="#menu" class="hero-btn cursor-pointer align-center">Order Now <span>&rarr;</span></a>
+                <a href="#menu" class="hero-btn cursor-pointer d-flex align-center">
+                    Order Now <i class="ri-arrow-right-line"></i>
+                </a>
             </div>
         </section>
-        <section>
-            <div class="cantainer d-flex">
-                <div class="col-3 filter-sidebar card-subtle">
-                    <div class="d-flex justify-between align-center border-b-slate-100">
-                        <div class="col-4 d-flex justify-center align-center p-10">
+
+        <section id="menu" class="menu-section">
+            <div class="container menu-layout d-flex">
+                <!-- Sidebar Filters -->
+                <aside class="col-3 filter-sidebar card-subtle">
+                    <div class="d-flex justify-between align-center border-b-slate-100 p-10">
+                        <div class="d-flex align-center">
                             <i class="ri-equalizer-line icon"></i>
                             <p class="filter-text">Filters</p>
                         </div>
-                        <div class="col-4">
-                            <button class="clear-text">Clear Filters</button>
-                        </div>
+                        <button type="button" class="clear-text cursor-pointer">Clear Filters</button>
                     </div>
+
                     <div class="cat-box">
                         <p class="price-filter-title">Categories</p>
                         <ul class="cat-checkbox">
                             <li class="d-flex justify-between align-center">
-                                <div>
+                                <label class="d-flex align-center cursor-pointer gap-8">
                                     <input type="checkbox" class="filter-checkbox">
-                                    Burgers
-                                </div>
+                                    <span>Burgers</span>
+                                </label>
                                 <span class="cat-count">12</span>
                             </li>
                             <li class="d-flex justify-between align-center">
-                                <div>
+                                <label class="d-flex align-center cursor-pointer gap-8">
                                     <input type="checkbox" class="filter-checkbox">
-                                    Pizza
-                                </div>
+                                    <span>Pizza</span>
+                                </label>
                                 <span class="cat-count">9</span>
                             </li>
                             <li class="d-flex justify-between align-center">
-                                <div>
+                                <label class="d-flex align-center cursor-pointer gap-8">
                                     <input type="checkbox" class="filter-checkbox">
-                                    Bowls
-                                </div>
+                                    <span>Bowls</span>
+                                </label>
                                 <span class="cat-count">7</span>
                             </li>
                             <li class="d-flex justify-between align-center">
-                                <div>
+                                <label class="d-flex align-center cursor-pointer gap-8">
                                     <input type="checkbox" class="filter-checkbox">
-                                    Pasta
-                                </div>
+                                    <span>Pasta</span>
+                                </label>
                                 <span class="cat-count">6</span>
                             </li>
                             <li class="d-flex justify-between align-center">
-                                <div>
+                                <label class="d-flex align-center cursor-pointer gap-8">
                                     <input type="checkbox" class="filter-checkbox">
-                                    Salads
-                                </div>
+                                    <span>Salads</span>
+                                </label>
                                 <span class="cat-count">10</span>
                             </li>
                             <li class="d-flex justify-between align-center">
-                                <div>
+                                <label class="d-flex align-center cursor-pointer gap-8">
                                     <input type="checkbox" class="filter-checkbox">
-                                    Desserts
-                                </div>
+                                    <span>Desserts</span>
+                                </label>
                                 <span class="cat-count">5</span>
                             </li>
                         </ul>
                     </div>
+
                     <div class="price-filter">
                         <div class="price-filter-header d-flex align-center justify-between">
                             <h3 class="price-filter-title">Price Range</h3>
@@ -142,81 +159,85 @@
                             <span>$50</span>
                         </div>
                     </div>
+
                     <div class="rating-box">
                         <p class="price-filter-title">Customer Rating</p>
-                        <ul class="cat-checkbox ">
-                            <li class="rat-radio ">
-                                <div class="d-flex">
-                                    <input type="radio">
-                                    <div class="star-box">
+                        <ul class="cat-checkbox">
+                            <li class="rat-radio">
+                                <label class="d-flex align-center cursor-pointer">
+                                    <input type="radio" name="rating">
+                                    <div class="star-box d-flex align-center">
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-half-s-fill fill-star"></i>
                                     </div>
-                                </div>
-                            </li>
-                            <li class="rat-radio">+
-                                <div class="d-flex">
-                                    <input type="radio">
-                                    <div class="star-box">
-                                        <i class="ri-star-s-fill fill-star"></i>
-                                        <i class="ri-star-s-fill fill-star"></i>
-                                        <i class="ri-star-s-fill fill-star"></i>
-                                        <i class="ri-star-s-fill fill-star"></i>
-                                        <i class="ri-star-s-line star"></i>
-                                    </div>
-                                </div>
+                                </label>
                             </li>
                             <li class="rat-radio">
-                                <div class="d-flex">
-                                    <input type="radio">
-                                    <div class="star-box">
+                                <label class="d-flex align-center cursor-pointer">
+                                    <input type="radio" name="rating">
+                                    <div class="star-box d-flex align-center">
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-fill fill-star"></i>
+                                        <i class="ri-star-s-line star"></i>
+                                    </div>
+                                </label>
+                            </li>
+                            <li class="rat-radio">
+                                <label class="d-flex align-center cursor-pointer">
+                                    <input type="radio" name="rating">
+                                    <div class="star-box d-flex align-center">
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-s-fill fill-star"></i>
                                         <i class="ri-star-s-line star"></i>
                                         <i class="ri-star-s-line star"></i>
                                     </div>
-                                </div>
+                                </label>
                             </li>
                         </ul>
                     </div>
-                    <div class="dietry-option d-flex flex-wrap">
-                        <p class="price-filter-title">Customer Rating</p>
-                        <div class="dietary-options">
+
+                    <div class="dietry-option">
+                        <p class="price-filter-title">Dietary Preferences</p>
+                        <div class="dietary-options d-flex flex-wrap">
                             <label class="dietary-label cursor-pointer">
                                 <input type="checkbox" checked class="dietary-checkbox" />
                                 <span class="dietary-pill emerald">
-                                    <i class="fa-solid fa-leaf"></i> Vegetarian
+                                    <i class="ri-leaf-line"></i> Vegetarian
                                 </span>
                             </label>
 
                             <label class="dietary-label cursor-pointer">
                                 <input type="checkbox" class="dietary-checkbox" />
                                 <span class="dietary-pill emerald">
-                                    <i class="fa-solid fa-seedling"></i> Vegan
+                                    <i class="ri-seedling-line"></i> Vegan
                                 </span>
                             </label>
 
                             <label class="dietary-label cursor-pointer">
                                 <input type="checkbox" class="dietary-checkbox" />
                                 <span class="dietary-pill amber">
-                                    <i class="fa-solid fa-wheat-awn-circle-exclamation"></i> Gluten-Free
+                                    <i class="ri-forbid-2-line"></i> Gluten-Free
                                 </span>
                             </label>
 
                             <label class="dietary-label cursor-pointer">
                                 <input type="checkbox" class="dietary-checkbox" />
                                 <span class="dietary-pill rose">
-                                    <i class="fa-solid fa-pepper-hot"></i> Spicy
+                                    <i class="ri-fire-line"></i> Spicy
                                 </span>
                             </label>
                         </div>
                     </div>
-                </div>
-                <div class="col-9 filter-sidebar">
+                </aside>
+
+                <!-- Main Product Area -->
+                <div class="col-9 content-area">
                     <div class="sorting-bar d-flex align-center justify-between flex-wrap">
                         <p class="sorting-count">
                             Showing <strong>8</strong> delicious items
@@ -231,13 +252,12 @@
                                     <option value="price-high">Price: High to Low</option>
                                     <option value="rating">Highest Rated</option>
                                 </select>
-                                <i class="fa-solid fa-chevron-down select-icon"></i>
+                                <i class="ri-arrow-down-s-line select-icon"></i>
                             </div>
                         </div>
                     </div>
 
                     <div class="product-grid">
-
                         <article class="product-card">
                             <div class="product-media">
                                 <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
@@ -248,7 +268,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Smoky Brioche Burger</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.9
+                                        <i class="ri-star-fill"></i> 4.9
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -275,7 +295,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Margherita Wood-Fired</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.8
+                                        <i class="ri-star-fill"></i> 4.8
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -302,7 +322,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Harvest Buddha Bowl</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.7
+                                        <i class="ri-star-fill"></i> 4.7
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -318,6 +338,7 @@
                                 </div>
                             </div>
                         </article>
+
                         <article class="product-card">
                             <div class="product-media">
                                 <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&q=80"
@@ -328,7 +349,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Spicy Arrabbiata Penne</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.6
+                                        <i class="ri-star-fill"></i> 4.6
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -355,7 +376,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Mediterranean Crunch Salad</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.8
+                                        <i class="ri-star-fill"></i> 4.8
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -382,7 +403,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Saffron Citrus Spritz</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.9
+                                        <i class="ri-star-fill"></i> 4.9
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -409,7 +430,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Hot Honey Pepperoni</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.9
+                                        <i class="ri-star-fill"></i> 4.9
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -436,7 +457,7 @@
                                 <div class="product-header d-flex justify-between">
                                     <h3 class="product-title">Artisan Glazed Brioche</h3>
                                     <span class="product-rating d-flex align-center">
-                                        <i class="fa-solid fa-star"></i> 4.8
+                                        <i class="ri-star-fill"></i> 4.8
                                     </span>
                                 </div>
                                 <p class="product-description">
@@ -457,6 +478,7 @@
             </div>
         </section>
     </main>
+
     <footer class="site-footer">
         <div class="container">
             <div class="footer-grid">
@@ -507,15 +529,15 @@
                     <h4 class="footer-heading">Contact</h4>
                     <ul class="footer-contact">
                         <li class="d-flex align-center">
-                            <i class="fa-solid fa-location-dot"></i>
-                            <span>142 Midas Square, Parvat Gam , Surat</span>
+                            <i class="ri-map-pin-line"></i>
+                            <span>142 Midas Square, Parvat Gam, Surat</span>
                         </li>
                         <li class="d-flex align-center">
-                            <i class="fa-solid fa-phone"></i>
+                            <i class="ri-phone-line"></i>
                             <span>+91 9274472620</span>
                         </li>
                         <li class="d-flex align-center">
-                            <i class="fa-solid fa-envelope"></i>
+                            <i class="ri-mail-line"></i>
                             <span>dhruvipaswala4@gmail.com</span>
                         </li>
                     </ul>
