@@ -19,7 +19,9 @@ A modern, fully responsive restaurant menu and food-ordering web interface built
 ---
 
 ## 📸 Screenshots
-
+<img src="./image/desktop-1.png" />
+<img src="./image/desktop-2.png" />
+<img src="./image/desktop-3.png" />
 
 
 ---
