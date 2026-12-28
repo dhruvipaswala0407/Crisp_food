@@ -10,11 +10,11 @@ A modern, fully responsive restaurant menu and food-ordering web interface built
 
 ---
 
-## 🎥 Project Explanation Video
+## 🎥 Project Walkthrough 
 
-> Replace `[https://drive.google.com/drive/folders/1RN2lzLroHNViPchSJTu9Jjh65ST8Mw_Q?dmr=1&ec=wgc-drive-hero-goto](https://drive.google.com/drive/folders/1RN2lzLroHNViPchSJTu9Jjh65ST8Mw_Q?dmr=1&ec=wgc-drive-hero-goto)` with your YouTube, Loom, or GitHub video link.
+- 🎬 **Video Walkthrough:** [[https://drive.google.com/drive/folders/1_6TjIXaMBEbZdck1gIH8CH3EkAVZv7dw?dmr=1&ec=wgc-drive-hero-goto](https://drive.google.com/drive/folders/1RN2lzLroHNViPchSJTu9Jjh65ST8Mw_Q?dmr=1&ec=wgc-drive-hero-goto)
 
-[![Watch Explanation Video](https://img.shields.io/badge/Watch-Explanation_Video-DC3545?style=for-the-badge&logo=youtube&logoColor=white)]((https://drive.google.com/drive/folders/1RN2lzLroHNViPchSJTu9Jjh65ST8Mw_Q?dmr=1&ec=wgc-drive-hero-goto))
+---
 
 ---
 
